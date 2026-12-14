@@ -1,0 +1,2 @@
+# Preserve supplied file bytes for checksum verification across platforms.
+* -text

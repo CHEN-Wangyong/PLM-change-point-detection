@@ -1,0 +1,370 @@
+fold,eta,column,solver
+0,1.2,0,QP
+0,1.2,1,QP
+0,1.2,2,QP
+0,1.2,3,QP
+0,1.2,4,QP
+0,1.2,5,affine KKT
+0,1.2,6,affine KKT
+0,1.2,7,QP
+0,1.2,8,affine KKT
+0,2.4,0,QP
+0,2.4,1,affine KKT
+0,2.4,2,QP
+0,2.4,3,affine KKT
+0,2.4,4,affine KKT
+0,2.4,5,affine KKT
+0,2.4,6,affine KKT
+0,2.4,7,QP
+0,2.4,8,affine KKT
+0,4.8,0,affine KKT
+0,4.8,1,affine KKT
+0,4.8,2,affine KKT
+0,4.8,3,affine KKT
+0,4.8,4,affine KKT
+0,4.8,5,affine KKT
+0,4.8,6,affine KKT
+0,4.8,7,affine KKT
+0,4.8,8,affine KKT
+0,9.6,0,affine KKT
+0,9.6,1,affine KKT
+0,9.6,2,affine KKT
+0,9.6,3,affine KKT
+0,9.6,4,affine KKT
+0,9.6,5,affine KKT
+0,9.6,6,affine KKT
+0,9.6,7,affine KKT
+0,9.6,8,affine KKT
+0,19.2,0,affine KKT
+0,19.2,1,affine KKT
+0,19.2,2,affine KKT
+0,19.2,3,affine KKT
+0,19.2,4,affine KKT
+0,19.2,5,affine KKT
+0,19.2,6,affine KKT
+0,19.2,7,affine KKT
+0,19.2,8,affine KKT
+0,38.4,0,affine KKT
+0,38.4,1,affine KKT
+0,38.4,2,affine KKT
+0,38.4,3,affine KKT
+0,38.4,4,affine KKT
+0,38.4,5,affine KKT
+0,38.4,6,affine KKT
+0,38.4,7,affine KKT
+0,38.4,8,affine KKT
+0,76.8,0,affine KKT
+0,76.8,1,affine KKT
+0,76.8,2,affine KKT
+0,76.8,3,affine KKT
+0,76.8,4,affine KKT
+0,76.8,5,affine KKT
+0,76.8,6,affine KKT
+0,76.8,7,affine KKT
+0,76.8,8,affine KKT
+0,153.6,0,affine KKT
+0,153.6,1,affine KKT
+0,153.6,2,affine KKT
+0,153.6,3,affine KKT
+0,153.6,4,affine KKT
+0,153.6,5,affine KKT
+0,153.6,6,affine KKT
+0,153.6,7,affine KKT
+0,153.6,8,affine KKT
+1,1.2,0,QP
+1,1.2,1,QP
+1,1.2,2,QP
+1,1.2,3,QP
+1,1.2,4,QP
+1,1.2,5,affine KKT
+1,1.2,6,affine KKT
+1,1.2,7,QP
+1,1.2,8,affine KKT
+1,2.4,0,QP
+1,2.4,1,QP
+1,2.4,2,QP
+1,2.4,3,affine KKT
+1,2.4,4,affine KKT
+1,2.4,5,affine KKT
+1,2.4,6,affine KKT
+1,2.4,7,affine KKT
+1,2.4,8,affine KKT
+1,4.8,0,affine KKT
+1,4.8,1,affine KKT
+1,4.8,2,affine KKT
+1,4.8,3,affine KKT
+1,4.8,4,affine KKT
+1,4.8,5,affine KKT
+1,4.8,6,affine KKT
+1,4.8,7,affine KKT
+1,4.8,8,affine KKT
+1,9.6,0,affine KKT
+1,9.6,1,affine KKT
+1,9.6,2,affine KKT
+1,9.6,3,affine KKT
+1,9.6,4,affine KKT
+1,9.6,5,affine KKT
+1,9.6,6,affine KKT
+1,9.6,7,affine KKT
+1,9.6,8,affine KKT
+1,19.2,0,affine KKT
+1,19.2,1,affine KKT
+1,19.2,2,affine KKT
+1,19.2,3,affine KKT
+1,19.2,4,affine KKT
+1,19.2,5,affine KKT
+1,19.2,6,affine KKT
+1,19.2,7,affine KKT
+1,19.2,8,affine KKT
+1,38.4,0,affine KKT
+1,38.4,1,affine KKT
+1,38.4,2,affine KKT
+1,38.4,3,affine KKT
+1,38.4,4,affine KKT
+1,38.4,5,affine KKT
+1,38.4,6,affine KKT
+1,38.4,7,affine KKT
+1,38.4,8,affine KKT
+1,76.8,0,affine KKT
+1,76.8,1,affine KKT
+1,76.8,2,affine KKT
+1,76.8,3,affine KKT
+1,76.8,4,affine KKT
+1,76.8,5,affine KKT
+1,76.8,6,affine KKT
+1,76.8,7,affine KKT
+1,76.8,8,affine KKT
+1,153.6,0,affine KKT
+1,153.6,1,affine KKT
+1,153.6,2,affine KKT
+1,153.6,3,affine KKT
+1,153.6,4,affine KKT
+1,153.6,5,affine KKT
+1,153.6,6,affine KKT
+1,153.6,7,affine KKT
+1,153.6,8,affine KKT
+2,1.2,0,QP
+2,1.2,1,QP
+2,1.2,2,QP
+2,1.2,3,QP
+2,1.2,4,QP
+2,1.2,5,affine KKT
+2,1.2,6,affine KKT
+2,1.2,7,QP
+2,1.2,8,affine KKT
+2,2.4,0,affine KKT
+2,2.4,1,QP
+2,2.4,2,QP
+2,2.4,3,affine KKT
+2,2.4,4,affine KKT
+2,2.4,5,affine KKT
+2,2.4,6,affine KKT
+2,2.4,7,QP
+2,2.4,8,affine KKT
+2,4.8,0,affine KKT
+2,4.8,1,affine KKT
+2,4.8,2,affine KKT
+2,4.8,3,affine KKT
+2,4.8,4,affine KKT
+2,4.8,5,affine KKT
+2,4.8,6,affine KKT
+2,4.8,7,affine KKT
+2,4.8,8,affine KKT
+2,9.6,0,affine KKT
+2,9.6,1,affine KKT
+2,9.6,2,affine KKT
+2,9.6,3,affine KKT
+2,9.6,4,affine KKT
+2,9.6,5,affine KKT
+2,9.6,6,affine KKT
+2,9.6,7,affine KKT
+2,9.6,8,affine KKT
+2,19.2,0,affine KKT
+2,19.2,1,affine KKT
+2,19.2,2,affine KKT
+2,19.2,3,affine KKT
+2,19.2,4,affine KKT
+2,19.2,5,affine KKT
+2,19.2,6,affine KKT
+2,19.2,7,affine KKT
+2,19.2,8,affine KKT
+2,38.4,0,affine KKT
+2,38.4,1,affine KKT
+2,38.4,2,affine KKT
+2,38.4,3,affine KKT
+2,38.4,4,affine KKT
+2,38.4,5,affine KKT
+2,38.4,6,affine KKT
+2,38.4,7,affine KKT
+2,38.4,8,affine KKT
+2,76.8,0,affine KKT
+2,76.8,1,affine KKT
+2,76.8,2,affine KKT
+2,76.8,3,affine KKT
+2,76.8,4,affine KKT
+2,76.8,5,affine KKT
+2,76.8,6,affine KKT
+2,76.8,7,affine KKT
+2,76.8,8,affine KKT
+2,153.6,0,affine KKT
+2,153.6,1,affine KKT
+2,153.6,2,affine KKT
+2,153.6,3,affine KKT
+2,153.6,4,affine KKT
+2,153.6,5,affine KKT
+2,153.6,6,affine KKT
+2,153.6,7,affine KKT
+2,153.6,8,affine KKT
+3,1.2,0,QP
+3,1.2,1,QP
+3,1.2,2,QP
+3,1.2,3,QP
+3,1.2,4,QP
+3,1.2,5,affine KKT
+3,1.2,6,affine KKT
+3,1.2,7,QP
+3,1.2,8,affine KKT
+3,2.4,0,affine KKT
+3,2.4,1,QP
+3,2.4,2,QP
+3,2.4,3,QP
+3,2.4,4,affine KKT
+3,2.4,5,affine KKT
+3,2.4,6,affine KKT
+3,2.4,7,QP
+3,2.4,8,affine KKT
+3,4.8,0,affine KKT
+3,4.8,1,affine KKT
+3,4.8,2,affine KKT
+3,4.8,3,affine KKT
+3,4.8,4,affine KKT
+3,4.8,5,affine KKT
+3,4.8,6,affine KKT
+3,4.8,7,affine KKT
+3,4.8,8,affine KKT
+3,9.6,0,affine KKT
+3,9.6,1,affine KKT
+3,9.6,2,affine KKT
+3,9.6,3,affine KKT
+3,9.6,4,affine KKT
+3,9.6,5,affine KKT
+3,9.6,6,affine KKT
+3,9.6,7,affine KKT
+3,9.6,8,affine KKT
+3,19.2,0,affine KKT
+3,19.2,1,affine KKT
+3,19.2,2,affine KKT
+3,19.2,3,affine KKT
+3,19.2,4,affine KKT
+3,19.2,5,affine KKT
+3,19.2,6,affine KKT
+3,19.2,7,affine KKT
+3,19.2,8,affine KKT
+3,38.4,0,affine KKT
+3,38.4,1,affine KKT
+3,38.4,2,affine KKT
+3,38.4,3,affine KKT
+3,38.4,4,affine KKT
+3,38.4,5,affine KKT
+3,38.4,6,affine KKT
+3,38.4,7,affine KKT
+3,38.4,8,affine KKT
+3,76.8,0,affine KKT
+3,76.8,1,affine KKT
+3,76.8,2,affine KKT
+3,76.8,3,affine KKT
+3,76.8,4,affine KKT
+3,76.8,5,affine KKT
+3,76.8,6,affine KKT
+3,76.8,7,affine KKT
+3,76.8,8,affine KKT
+3,153.6,0,affine KKT
+3,153.6,1,affine KKT
+3,153.6,2,affine KKT
+3,153.6,3,affine KKT
+3,153.6,4,affine KKT
+3,153.6,5,affine KKT
+3,153.6,6,affine KKT
+3,153.6,7,affine KKT
+3,153.6,8,affine KKT
+4,1.2,0,QP
+4,1.2,1,QP
+4,1.2,2,QP
+4,1.2,3,QP
+4,1.2,4,QP
+4,1.2,5,affine KKT
+4,1.2,6,affine KKT
+4,1.2,7,QP
+4,1.2,8,affine KKT
+4,2.4,0,affine KKT
+4,2.4,1,QP
+4,2.4,2,QP
+4,2.4,3,affine KKT
+4,2.4,4,affine KKT
+4,2.4,5,affine KKT
+4,2.4,6,affine KKT
+4,2.4,7,affine KKT
+4,2.4,8,affine KKT
+4,4.8,0,affine KKT
+4,4.8,1,affine KKT
+4,4.8,2,affine KKT
+4,4.8,3,affine KKT
+4,4.8,4,affine KKT
+4,4.8,5,affine KKT
+4,4.8,6,affine KKT
+4,4.8,7,affine KKT
+4,4.8,8,affine KKT
+4,9.6,0,affine KKT
+4,9.6,1,affine KKT
+4,9.6,2,affine KKT
+4,9.6,3,affine KKT
+4,9.6,4,affine KKT
+4,9.6,5,affine KKT
+4,9.6,6,affine KKT
+4,9.6,7,affine KKT
+4,9.6,8,affine KKT
+4,19.2,0,affine KKT
+4,19.2,1,affine KKT
+4,19.2,2,affine KKT
+4,19.2,3,affine KKT
+4,19.2,4,affine KKT
+4,19.2,5,affine KKT
+4,19.2,6,affine KKT
+4,19.2,7,affine KKT
+4,19.2,8,affine KKT
+4,38.4,0,affine KKT
+4,38.4,1,affine KKT
+4,38.4,2,affine KKT
+4,38.4,3,affine KKT
+4,38.4,4,affine KKT
+4,38.4,5,affine KKT
+4,38.4,6,affine KKT
+4,38.4,7,affine KKT
+4,38.4,8,affine KKT
+4,76.8,0,affine KKT
+4,76.8,1,affine KKT
+4,76.8,2,affine KKT
+4,76.8,3,affine KKT
+4,76.8,4,affine KKT
+4,76.8,5,affine KKT
+4,76.8,6,affine KKT
+4,76.8,7,affine KKT
+4,76.8,8,affine KKT
+4,153.6,0,affine KKT
+4,153.6,1,affine KKT
+4,153.6,2,affine KKT
+4,153.6,3,affine KKT
+4,153.6,4,affine KKT
+4,153.6,5,affine KKT
+4,153.6,6,affine KKT
+4,153.6,7,affine KKT
+4,153.6,8,affine KKT
+-1,2.4,0,QP
+-1,2.4,1,QP
+-1,2.4,2,QP
+-1,2.4,3,affine KKT
+-1,2.4,4,QP
+-1,2.4,5,affine KKT
+-1,2.4,6,affine KKT
+-1,2.4,7,QP
+-1,2.4,8,affine KKT
